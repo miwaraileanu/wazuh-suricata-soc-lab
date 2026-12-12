@@ -1,0 +1,9 @@
+<!--
+  Added to /var/ossec/etc/ossec.conf on the WAZUH MANAGER (192.168.56.5),
+  inside <ossec_config>, so the manager ingests Suricata's eve.json.
+  Restart after editing:  sudo systemctl restart wazuh-manager
+-->
+<localfile>
+  <log_format>json</log_format>
+  <location>/var/log/suricata/eve.json</location>
+</localfile>

@@ -1,0 +1,9 @@
+<!--
+  Added to C:\Program Files (x86)\ossec-agent\ossec.conf on the WINDOWS CLIENT
+  (192.168.56.10), inside <ossec_config>, so Sysmon telemetry reaches Wazuh.
+  Restart after editing:  Restart-Service -Name wazuh   (PowerShell as Admin)
+-->
+<localfile>
+  <location>Microsoft-Windows-Sysmon/Operational</location>
+  <log_format>eventchannel</log_format>
+</localfile>

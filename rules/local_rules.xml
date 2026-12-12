@@ -1,0 +1,35 @@
+<!--
+  Custom Wazuh rules for the lab.
+  File on the manager: /var/ossec/etc/rules/local_rules.xml
+  Custom rules use IDs from 100000+ so they never clash with built-in rules.
+
+  Test and reload after editing:
+    sudo /var/ossec/bin/wazuh-analysisd -t
+    sudo systemctl restart wazuh-manager
+
+  STATUS: drafted, not yet deployed (planned for the next session).
+-->
+<group name="suricata,custom,">
+
+  <!-- Tag Suricata ET SCAN alerts with MITRE T1046 (Network Service Discovery)
+       and raise the level from the generic 3 to 6 so scans stand out. -->
+  <rule id="100100" level="6">
+    <if_sid>86601</if_sid>
+    <field name="alert.signature" type="pcre2">^ET SCAN</field>
+    <description>Suricata: Network scan from $(src_ip) to $(dest_ip) - $(alert.signature)</description>
+    <mitre>
+      <id>T1046</id>
+    </mitre>
+  </rule>
+
+  <!-- Tag ICMP ping sweeps as MITRE T1018 (Remote System Discovery). -->
+  <rule id="100101" level="3">
+    <if_sid>86601</if_sid>
+    <field name="alert.signature" type="pcre2">ICMP PING</field>
+    <description>Suricata: ICMP host discovery from $(src_ip) to $(dest_ip)</description>
+    <mitre>
+      <id>T1018</id>
+    </mitre>
+  </rule>
+
+</group>

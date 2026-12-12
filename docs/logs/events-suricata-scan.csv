@@ -1,0 +1,36 @@
+timestamp,agent.name,rule.description,rule.level,rule.id,data.src_ip,data.dest_ip,data.dest_port
+"Dec 12, 2026 @ 17:50:45.386",wazuh,Suricata: Alert - ET SCAN Potential SSH Scan OUTBOUND,3,86601,192.168.56.90,192.168.56.30,22
+"Dec 12, 2026 @ 17:50:39.375",wazuh,Suricata: Alert - ET SCAN Potential SSH Scan OUTBOUND,3,86601,192.168.56.90,192.168.56.30,22
+"Dec 12, 2026 @ 17:50:33.368",wazuh,Suricata: Alert - ET SCAN LibSSH Based Frequent SSH Connections Likely BruteForce Attack,3,86601,192.168.56.90,192.168.56.30,22
+"Dec 12, 2026 @ 17:50:33.368",wazuh,Suricata: Alert - ET SCAN Potential SSH Scan,3,86601,192.168.56.90,192.168.56.30,22
+"Dec 12, 2026 @ 17:50:33.368",wazuh,Suricata: Alert - ET SCAN Potential SSH Scan OUTBOUND,3,86601,192.168.56.90,192.168.56.30,22
+"Dec 12, 2026 @ 17:43:48.571",wazuh,Suricata: Alert - SURICATA Ethertype unknown,3,86601,,,
+"Dec 12, 2026 @ 17:28:02.197",wazuh,Suricata: Alert - SURICATA Ethertype unknown,3,86601,,,
+"Dec 12, 2026 @ 17:20:31.510",wazuh,Suricata: Alert - ET SCAN Suspicious inbound to PostgreSQL port 5432,3,86601,192.168.56.90,192.168.56.30,5432
+"Dec 12, 2026 @ 17:20:31.510",wazuh,Suricata: Alert - ET SCAN Suspicious inbound to Oracle SQL port 1521,3,86601,192.168.56.90,192.168.56.30,1521
+"Dec 12, 2026 @ 17:20:31.510",wazuh,Suricata: Alert - ET SCAN Suspicious inbound to MSSQL port 1433,3,86601,192.168.56.90,192.168.56.30,1433
+"Dec 12, 2026 @ 17:20:31.510",wazuh,Suricata: Alert - ET SCAN Suspicious inbound to mySQL port 3306,3,86601,192.168.56.90,192.168.56.30,3306
+"Dec 12, 2026 @ 17:17:48.363",wazuh,Suricata: Alert - ET SCAN Suspicious inbound to PostgreSQL port 5432,3,86601,192.168.56.90,192.168.56.30,5432
+"Dec 12, 2026 @ 17:17:48.363",wazuh,Suricata: Alert - ET SCAN Suspicious inbound to MSSQL port 1433,3,86601,192.168.56.90,192.168.56.30,1433
+"Dec 12, 2026 @ 17:17:48.363",wazuh,Suricata: Alert - ET SCAN Suspicious inbound to Oracle SQL port 1521,3,86601,192.168.56.90,192.168.56.30,1521
+"Dec 12, 2026 @ 17:17:48.363",wazuh,Suricata: Alert - ET SCAN Potential VNC Scan 5800-5820,3,86601,192.168.56.90,192.168.56.30,5811
+"Dec 12, 2026 @ 17:17:48.362",wazuh,Suricata: Alert - ET SCAN Suspicious inbound to mySQL port 3306,3,86601,192.168.56.90,192.168.56.30,3306
+"Dec 12, 2026 @ 17:15:30.085",wazuh,Suricata: Alert - GPL ICMP PING *NIX,3,86601,192.168.56.90,192.168.56.5,
+"Dec 12, 2026 @ 17:15:28.128",wazuh,Suricata: Alert - GPL ICMP PING *NIX,3,86601,192.168.56.90,192.168.56.5,
+"Dec 12, 2026 @ 17:15:28.105",wazuh,Suricata: Alert - GPL ICMP PING *NIX,3,86601,192.168.56.90,192.168.56.5,
+"Dec 12, 2026 @ 17:15:26.138",wazuh,Suricata: Alert - GPL ICMP PING *NIX,3,86601,192.168.56.90,192.168.56.5,
+"Dec 12, 2026 @ 17:15:26.069",wazuh,Suricata: Alert - GPL ICMP PING *NIX,3,86601,192.168.56.90,192.168.56.5,
+"Dec 12, 2026 @ 17:15:24.122",wazuh,Suricata: Alert - GPL ICMP PING *NIX,3,86601,192.168.56.90,192.168.56.5,
+"Dec 12, 2026 @ 17:15:24.072",wazuh,Suricata: Alert - GPL ICMP PING *NIX,3,86601,192.168.56.90,192.168.56.5,
+"Dec 12, 2026 @ 17:15:22.119",wazuh,Suricata: Alert - GPL ICMP PING *NIX,3,86601,192.168.56.90,192.168.56.5,
+"Dec 12, 2026 @ 17:15:22.066",wazuh,Suricata: Alert - GPL ICMP PING *NIX,3,86601,192.168.56.90,192.168.56.5,
+"Dec 12, 2026 @ 17:15:20.112",wazuh,Suricata: Alert - GPL ICMP PING *NIX,3,86601,192.168.56.90,192.168.56.5,
+"Dec 12, 2026 @ 17:15:20.062",wazuh,Suricata: Alert - GPL ICMP PING *NIX,3,86601,192.168.56.90,192.168.56.5,
+"Dec 12, 2026 @ 17:15:04.051",wazuh,Suricata: Alert - GPL ICMP PING *NIX,3,86601,192.168.56.90,192.168.56.5,
+"Dec 12, 2026 @ 17:15:02.049",wazuh,Suricata: Alert - GPL ICMP PING *NIX,3,86601,192.168.56.90,192.168.56.5,
+"Dec 12, 2026 @ 17:14:00.005",wazuh,Suricata: Alert - GPL ICMP PING *NIX,3,86601,192.168.56.117,192.168.56.5,
+"Dec 12, 2026 @ 17:13:58.005",wazuh,Suricata: Alert - GPL ICMP PING *NIX,3,86601,192.168.56.117,192.168.56.5,
+"Dec 12, 2026 @ 17:13:54.003",wazuh,Suricata: Alert - ET INFO Possible Kali Linux hostname in DHCP Request Packet,3,86601,0.0.0.0,255.255.255.255,67
+"Dec 12, 2026 @ 17:12:17.909",wazuh,Suricata: Alert - SURICATA Ethertype unknown,3,86601,,,
+"Dec 12, 2026 @ 17:07:35.455",wazuh,Suricata: Alert - ET INFO Possible Kali Linux hostname in DHCP Request Packet,3,86601,0.0.0.0,255.255.255.255,67
+"Dec 12, 2026 @ 16:56:32.589",wazuh,Suricata: Alert - SURICATA Ethertype unknown,3,86601,,,

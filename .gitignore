@@ -1,0 +1,60 @@
+# ---- Secrets & credentials ----
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.crt
+*.csr
+*.p12
+*.pfx
+*.jks
+*.ppk
+*.kdbx
+id_rsa*
+id_ed25519*
+id_ecdsa*
+*.ovpn
+*secret*
+*credential*
+*passwords*.txt
+
+# ---- Wazuh install / enrollment artefacts ----
+# wazuh-install.sh output: contains admin, kibanaserver and API passwords
+wazuh-passwords.txt
+wazuh-install-files.tar
+wazuh-certificates/
+wazuh-certificates.tar
+# Agent enrollment password and registered agent keys
+authd.pass
+client.keys
+# Install config generated with real node names/IPs
+config.yml
+
+# ---- Attack wordlists (lab stays self-contained, not a credential dump) ----
+users.txt
+pass.txt
+rockyou.txt*
+*.lst
+
+# ---- Raw captures, logs and VM images (large, may hold real traffic) ----
+*.pcap
+*.pcapng
+*.log
+eve.json
+*.ova
+*.ovf
+*.vdi
+*.vmdk
+*.vhd
+*.vhdx
+*.iso
+
+# ---- OS / editor noise ----
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*~
+.vscode/
+.idea/

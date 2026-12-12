@@ -1,0 +1,15 @@
+<!--
+  Added to /var/ossec/etc/ossec.conf on the UBUNTU CLIENT AGENT (192.168.56.30),
+  inside <ossec_config>.
+
+  Why: the agent shipped collecting from journald only, where the built-in
+  SSH rules (5710/5712/5551, written for syslog format) did not match, so an
+  SSH brute force produced NO host alerts. Adding /var/log/auth.log as a
+  syslog input made those rules fire.
+
+  Restart after editing:  sudo systemctl restart wazuh-agent
+-->
+<localfile>
+  <log_format>syslog</log_format>
+  <location>/var/log/auth.log</location>
+</localfile>

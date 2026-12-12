@@ -1,0 +1,15 @@
+# Extract of /etc/suricata/suricata.yaml (vars + af-packet).
+# In this lab the attacker (Kali) sits INSIDE HOME_NET, so EXTERNAL_NET
+# is set to "any" — otherwise ET rules written as $EXTERNAL_NET -> $HOME_NET
+# would never fire on internal attacks.
+
+vars:
+  address-groups:
+    HOME_NET: "[192.168.56.0/24]"
+    EXTERNAL_NET: "any"
+
+af-packet:
+  - interface: enp0s8   # host-only lab adapter
+
+# community-id lets alerts be correlated with the Suricata flow records
+community-id: true
